@@ -1,0 +1,13 @@
+# Local tooling — not for upstream
+CLAUDE.md
+AGENTS.md
+GEMINI.md
+.claude/
+.claudecode/
+.cursor/
+.cursorrules
+.aider*
+
+# OS / misc
+Thumbs.db
+.DS_Store
